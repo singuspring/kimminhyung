@@ -32,7 +32,7 @@ public class LoggingAspect {
         System.out.println("메서드 종료: " + formattedTime);
     }
 
-    //@Around("execution(* com.example.demo.service.TargetService.*(..))")
+    @Around("execution(* com.example.demo.service.TargetService.*(..))")
     public Object aroundAdvice(ProceedingJoinPoint joinPoint) throws Throwable {
         long startTime = System.currentTimeMillis();
         System.out.println("=====【 @Around : 전 】=====");
